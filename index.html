@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Khushi Srivastava | Data Analyst | Python &amp; AI/ML Enthusiast</title>
+<meta name="description" content="Portfolio of Khushi Srivastava, an aspiring Data Analyst learning Python, SQL, Statistics, Machine Learning and Generative AI through hands-on projects.">
+<meta name="theme-color" content="#0B1120">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Khushi Srivastava | Data Analyst | Python &amp; AI/ML Enthusiast">
+<meta property="og:description" content="Learning Today. Building Tomorrow. Exploring the World of Data &amp; AI.">
+<!-- TODO: add og:url and og:image once the site is hosted -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230B1120'/%3E%3Ctext x='16' y='23' font-size='18' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%233B82F6'%3EK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@400;500&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ===== Design tokens ===== */
+:root{--bg:#0B1120;--bg-2:#111827;--accent:#3B82F6;--accent-2:#8B5CF6;--text:#F9FAFB;--muted:#9CA3AF;
+--border:rgba(59,130,246,.25);--glow:0 0 0 1px rgba(59,130,246,.6),0 0 32px rgba(59,130,246,.35);
+--grad:linear-gradient(90deg,#3B82F6,#8B5CF6)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--text);font:400 1rem/1.7 Inter,Poppins,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3,.btn,.lbl,nav a,.tab,.badge{font-family:Poppins,system-ui,sans-serif}
+h1{font-size:clamp(2.25rem,5vw,4rem);line-height:1.15;font-weight:700}
+h2{font-size:clamp(1.75rem,3.5vw,2.75rem);line-height:1.15;font-weight:700}
+h3{font-size:1.125rem;line-height:1.3;font-weight:600;margin-bottom:6px}
+a{color:inherit}p{color:var(--muted)}
+:focus-visible{outline:2px solid #A78BFA;outline-offset:3px}
+[hidden]{display:none!important}
+.wrap{max-width:1200px;margin:0 auto;padding:0 16px}
+section{position:relative;isolation:isolate;overflow:hidden;padding:64px 0}
+.alt{background:var(--bg-2)}
+.hz::before,.hz::after{content:"";position:absolute;z-index:-1;width:480px;height:480px;border-radius:50%;filter:blur(60px);opacity:.15;pointer-events:none}
+.hz::before{background:var(--accent);top:-140px;right:-160px}
+.hz::after{background:var(--accent-2);bottom:-160px;left:-160px}
+.lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);font-weight:600}
+.head{text-align:center;margin-bottom:40px}.head .lbl{display:block;margin-bottom:8px}
+.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.script{font-family:"Great Vibes",cursive,serif;font-style:italic;font-weight:400}
+/* Placeholder style: easy to spot and replace */
+.ph{display:inline-block;border:1px dashed var(--accent-2);border-radius:6px;padding:0 8px;color:#C4B5FD;font:italic 400 .875em/1.6 Inter,sans-serif}
+.skip{position:absolute;left:-999px;top:8px;z-index:100;background:var(--accent);padding:10px 16px;border-radius:8px}
+.skip:focus{left:8px}
+/* ===== Header / nav ===== */
+header{position:sticky;top:0;z-index:50;height:72px;background:rgba(11,17,32,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+header .wrap{height:100%;display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:2rem;line-height:1.3;text-decoration:none;padding-right:4px}
+nav ul{list-style:none;display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;background:rgba(11,17,32,.97);border-bottom:1px solid var(--border);padding:8px 16px 16px}
+nav.open ul{display:flex}
+nav a{position:relative;display:flex;align-items:center;min-height:48px;font-size:.75rem;text-transform:uppercase;letter-spacing:.12em;text-decoration:none;color:var(--muted);transition:color .2s}
+nav a::after{content:"";position:absolute;left:0;right:0;bottom:8px;height:2px;background:var(--grad);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+nav a:hover,nav a[aria-current]{color:var(--text)}
+nav a:hover::after,nav a[aria-current]::after{transform:scaleX(1)}
+.burger{width:44px;height:44px;display:grid;place-items:center;background:none;border:1px solid var(--border);border-radius:12px;color:var(--text);cursor:pointer}
+@media(min-width:900px){.burger{display:none}nav ul{display:flex;position:static;flex-direction:row;gap:28px;background:none;border:0;padding:0}nav a{min-height:44px}}
+/* ===== Buttons, icons ===== */
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:8px 28px;border-radius:999px;font-weight:500;font-size:.9375rem;text-decoration:none;border:1px solid var(--accent);background:transparent;color:var(--text);cursor:pointer;transition:filter .2s,transform .2s}
+.btn.pri{background:var(--accent);box-shadow:0 0 24px rgba(59,130,246,.5)}
+.btn:hover{filter:brightness(1.25);transform:translateY(-2px)}
+.btn.sm{padding:8px 20px;min-height:44px}
+.ic{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--border);background:rgba(17,24,39,.8);color:var(--text);transition:.2s}
+.ic:hover{border-color:var(--accent);box-shadow:var(--glow);transform:translateY(-2px)}
+.ic.miss{border:1px dashed var(--accent-2)}
+.socs{display:flex;gap:12px}
+/* ===== Hero ===== */
+#home{padding-top:40px}
+.hero{display:grid;gap:40px;align-items:center}
+.intro{font-size:.875rem;letter-spacing:.12em;text-transform:uppercase}
+.hero h1 .script{display:block;font-size:clamp(3.25rem,10vw,5.5rem);line-height:1.2;padding:2px 0 6px}
+.hero h1 .role{display:block}
+.lead{margin:20px 0 28px;max-width:540px;font-size:1.0625rem}
+.hero .socs{margin-top:28px}
+.vis{position:relative;display:grid;place-items:center;padding:24px 0}
+.vis::before{content:"";position:absolute;width:70%;aspect-ratio:1;border-radius:50%;background:var(--accent);filter:blur(80px);opacity:.28}
+.arch,.shape{width:min(300px,78%);aspect-ratio:3/4;border-radius:200px 200px 24px 24px}
+.arch{position:relative;z-index:2;border:2px solid var(--accent);box-shadow:var(--glow);background:linear-gradient(160deg,#1e3a8a,#312e81 55%,var(--bg-2));display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;overflow:hidden;text-align:center}
+.arch img{width:100%;height:100%;object-fit:cover}
+.arch .script{font-size:clamp(3.5rem,10vw,5rem);line-height:1.2}
+.arch.sm{width:min(250px,70%)}
+.shape{position:absolute;z-index:1;border:1px solid rgba(139,92,246,.45);animation:fl 7s ease-in-out infinite}
+.s1{transform:rotate(-8deg) translateX(-14%);background:rgba(139,92,246,.18)}
+.s2{transform:rotate(7deg) translateX(14%);background:rgba(59,130,246,.14);border-color:var(--border);animation-delay:-3s}
+@keyframes fl{50%{translate:0 -14px}}
+@media(min-width:900px){.hero{grid-template-columns:11fr 9fr}}
+/* ===== Cards & grids ===== */
+.grid{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:640px){.grid{gap:24px;grid-template-columns:1fr 1fr}}
+@media(min-width:1024px){.grid{grid-template-columns:repeat(3,1fr)}
+.areas .card:nth-child(3n+2){--y:24px}.areas .card:nth-child(3n+1){--r:-.8deg}.areas .card:nth-child(3n){--r:.8deg}}
+.card{background:rgba(17,24,39,.7);border:1px solid var(--border);border-radius:16px;padding:24px;transform:translateY(var(--y,0px)) rotate(var(--r,0deg));transition:transform .3s,box-shadow .3s,border-color .3s,opacity .3s}
+.card:hover{transform:translateY(calc(var(--y,0px) - 6px)) rotate(var(--r,0deg));border-color:rgba(59,130,246,.6);box-shadow:var(--glow)}
+.alt .card{background:rgba(11,17,32,.6)}
+.ico{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;margin-bottom:16px;color:var(--accent);background:rgba(59,130,246,.12);border:1px solid var(--border)}
+.card:nth-child(even) .ico{color:#A78BFA;background:rgba(139,92,246,.12)}
+/* ===== About ===== */
+.about{display:grid;gap:40px;align-items:center}
+@media(min-width:900px){.about{grid-template-columns:5fr 7fr}}
+.about h2{margin:8px 0 20px}.about p+p{margin-top:14px}
+.stats{display:grid;gap:12px;margin:24px 0}
+@media(min-width:640px){.stats{grid-template-columns:1fr 1fr}}
+.stat{display:flex;align-items:center;gap:14px;padding:14px 18px;border:1px solid var(--border);border-radius:16px;background:rgba(11,17,32,.6)}
+.chk{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:var(--accent);border:1px solid var(--accent);box-shadow:0 0 16px rgba(59,130,246,.35)}
+.stat b{font:600 1.125rem Poppins,sans-serif;color:var(--text)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:6px 14px;border-radius:999px;border:1px solid var(--border);font-size:.875rem;color:var(--muted);background:rgba(11,17,32,.6)}
+.skills{margin-top:72px}.skills .head{margin-bottom:28px}.skills .head p{margin-top:6px}
+.sk{display:grid;gap:16px}
+@media(min-width:768px){.sk{grid-template-columns:1fr 1fr;gap:20px 24px}}
+.sk .top{display:flex;justify-content:space-between;gap:12px;font-weight:500;color:var(--text)}
+.sk small{color:#A78BFA;font-size:.8125rem}
+.bar{height:8px;margin-top:12px;border-radius:99px;background:rgba(59,130,246,.15);overflow:hidden}
+.bar i{display:block;height:100%;width:0;border-radius:inherit;background:var(--grad);box-shadow:0 0 12px rgba(59,130,246,.6);transition:width 1.2s cubic-bezier(.2,.7,.2,1)}
+.in .bar i{width:var(--w)}
+/* ===== Process ===== */
+.steps{display:grid;gap:28px}
+.step{display:flex;gap:18px;position:relative;text-align:left}
+.circ{flex:none;position:relative;width:72px;height:72px;border-radius:50%;display:grid;place-items:center;color:var(--accent);border:1px solid var(--accent);background:var(--bg);box-shadow:var(--glow)}
+.circ b{position:absolute;top:-6px;right:-6px;width:26px;height:26px;border-radius:50%;background:var(--accent-2);color:#fff;font:600 .75rem/26px Poppins,sans-serif;text-align:center}
+.step:not(:last-child)::after{content:"";position:absolute;left:35px;top:76px;bottom:-24px;border-left:2px dashed var(--border)}
+@media(min-width:768px){.steps{grid-template-columns:repeat(3,1fr);gap:24px}.step{display:block;text-align:center}.circ{margin:0 auto 18px}
+.step:not(:last-child)::after{left:calc(50% + 48px);width:calc(100% - 72px);top:36px;bottom:auto;border-left:0;border-top:2px dashed var(--border)}}
+/* ===== Projects ===== */
+.tabs{display:flex;gap:12px;overflow-x:auto;padding:6px 4px 14px;margin-bottom:12px}
+@media(min-width:768px){.tabs{justify-content:center}}
+.tab{flex:none;min-height:44px;padding:0 22px;border-radius:999px;border:1px solid var(--border);background:var(--bg);color:var(--muted);font-weight:500;font-size:.875rem;cursor:pointer;transition:.2s}
+.tab:hover{color:var(--text);border-color:var(--accent)}
+.tab[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff;box-shadow:0 0 20px rgba(59,130,246,.5)}
+.proj{display:flex;flex-direction:column;overflow:hidden}
+.proj.out{opacity:0;transform:scale(.94)}
+.thumb{position:relative;aspect-ratio:16/9;margin:-24px -24px 20px;background:linear-gradient(135deg,var(--g1),var(--g2));display:grid;place-items:center;color:#F9FAFB}
+.thumb svg{width:70%;height:82%}
+.badge{position:absolute;top:12px;left:12px;font-size:.6875rem;letter-spacing:.1em;text-transform:uppercase;padding:3px 10px;border-radius:99px;background:rgba(11,17,32,.75);border:1px solid var(--border)}
+.proj p b{color:var(--text);font-weight:600}.proj .kl{margin-top:10px;font-size:.9375rem}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 20px}
+.tag{font-size:.75rem;padding:3px 12px;border-radius:99px;background:rgba(139,92,246,.15);border:1px solid rgba(139,92,246,.35);color:#DDD6FE}
+.proj .btn{margin-top:auto;font-size:.875rem;text-align:center}
+/* ===== Testimonials, contact, footer ===== */
+.empty{max-width:720px;margin:0 auto;text-align:center;padding:36px 24px;border-style:dashed}
+.empty .ico{margin:0 auto 16px}
+.cta{display:grid;gap:32px;padding:32px 20px;border:1px solid var(--border);border-radius:24px;background:linear-gradient(160deg,rgba(17,24,39,.92),rgba(11,17,32,.92));box-shadow:var(--glow)}
+@media(min-width:900px){.cta{grid-template-columns:1fr 1fr;gap:48px;padding:56px}}
+.cta h2{margin-bottom:10px}
+.mail{display:inline-block;margin:14px 0 20px;font:600 clamp(1.05rem,3vw,1.6rem)/1.3 Poppins,sans-serif;overflow-wrap:anywhere;text-decoration:underline;text-decoration-color:rgba(59,130,246,.5);text-underline-offset:6px}
+.mail:hover{text-decoration-color:var(--accent-2)}
+form{display:grid;gap:16px}
+label{display:block;font-size:.875rem;margin-bottom:6px}
+input,textarea{width:100%;min-height:48px;padding:12px 16px;border-radius:12px;border:1px solid var(--border);background:rgba(11,17,32,.8);color:var(--text);font:inherit;font-size:1rem}
+textarea{min-height:140px;resize:vertical}
+input:focus,textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(59,130,246,.25);outline:0}
+.note{font-size:.8125rem}
+footer{border-top:1px solid var(--border);background:var(--bg-2);padding:32px 0}
+.foot{display:flex;flex-direction:column;align-items:center;gap:20px;text-align:center}
+@media(min-width:900px){.foot{flex-direction:row;justify-content:space-between;text-align:left}}
+.foot .logo{font-size:1.75rem}
+/* ===== Motion ===== */
+.rv{opacity:0;translate:0 24px;transition:opacity .7s var(--d,0s),translate .7s var(--d,0s)}
+.rv.in{opacity:1;translate:0 0}
+.card.rv{transition:opacity .7s var(--d,0s),translate .7s var(--d,0s),transform .3s,box-shadow .3s,border-color .3s}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;translate:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap">
+  <a class="logo script grad" id="logo" href="#home" aria-label="Home"></a>
+  <nav id="nav" aria-label="Main"><button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Open menu"></button><ul id="menu"></ul></nav>
+</div></header>
+<main id="main"></main>
+<footer id="foot"></footer>
+
+<script>
+/* =====================================================================
+   EDIT HERE: all your content lives in this one object.
+   Empty strings ("") show a visible [Add: ...] placeholder on the page.
+   ===================================================================== */
+const CFG = {
+  name: "Khushi Srivastava",
+  initials: "KS",
+  role: "Data Analyst | Python & AI/ML Enthusiast",
+  tagline: "Learning Today. Building Tomorrow. Exploring the World of Data & AI.",
+  pitch: "I'm an enthusiastic learner exploring the world of data analytics and artificial intelligence, building practical projects and developing skills to solve real-world problems through data.",
+  photo: "khushi.jpeg",
+  email: "khushisrivastava279@gmail.com",
+  links: {
+    linkedin: "",       // TODO: LinkedIn profile URL
+    github: "",         // TODO: GitHub profile URL
+    portfolio: "",      // TODO: portfolio URL
+    cv: ""              // TODO: CV download link (e.g. "cv.pdf")
+  },
+  bio: [
+    "Hi! I'm Khushi Srivastava, an aspiring Data Analyst with a strong interest in technology, programming, and artificial intelligence.",
+    "I'm currently building my technical foundation in Python, SQL, Statistics, Data Analytics, and Machine Learning. I believe the best way to learn technology is by applying it, which is why I'm continuously working on hands-on projects and experimenting with real-world datasets.",
+    "Although I'm at the beginning of my professional journey, I'm passionate about learning, solving problems, and turning theoretical knowledge into practical solutions. My goal is to grow into a skilled data professional who can create meaningful impact through data-driven thinking."
+  ],
+  areas: [
+    {icon:"chart", title:"Data Analytics", text:"Exploring datasets, identifying patterns, performing exploratory data analysis, and communicating insights."},
+    {icon:"code",  title:"Python Programming", text:"Learning Python fundamentals, data structures, Pandas, NumPy, and data visualization."},
+    {icon:"db",    title:"SQL & Database Management", text:"Practicing SQL queries, joins, aggregations, subqueries, and database operations."},
+    {icon:"net",   title:"Machine Learning", text:"Exploring supervised and unsupervised learning, model building, and evaluation."},
+    {icon:"spark", title:"Generative AI", text:"Learning about large language models, prompt engineering, and AI-powered applications."}
+  ],
+  interests: [
+    "Exploring new technologies and tools",
+    "Solving analytical and logical problems",
+    "Building small projects to strengthen practical knowledge",
+    "Learning about artificial intelligence and emerging technologies",
+    "Sharing my learning journey with the tech community"
+  ],
+  // level = bar fill (0-100). Placeholder values: adjust honestly as you grow, and change stage ("Learning", ...) to match.
+  skills: [
+    {n:"Python", stage:"Learning", level:35},
+    {n:"SQL", stage:"Learning", level:35},
+    {n:"Statistics", stage:"Learning", level:35},
+    {n:"Data Analytics", stage:"Learning", level:35},
+    {n:"Machine Learning", stage:"Learning", level:35},
+    {n:"Generative AI", stage:"Learning", level:35}
+  ],
+  process: [
+    {icon:"search", title:"Explore the data", text:"Explore datasets, clean them, and find patterns."},
+    {icon:"layers", title:"Analyse and model", text:"Apply SQL, Python, statistics, and machine learning."},
+    {icon:"chat",   title:"Communicate insights", text:"Visualise and explain the findings."}
+  ],
+  filters: ["All", "Data Analytics", "SQL", "Machine Learning"],
+  // Sample projects: replace title/desc/learn/tools/github with real ones. thumb: "chart" | "table" | "model"
+  projects: [
+    {cat:"Data Analytics", thumb:"chart", g:["#1e3a8a","#4c1d95"], title:"Exploratory Data Analysis – Sales Dataset",
+     desc:"Used Python, Pandas, and Matplotlib to explore a sample sales dataset, identify trends, and understand customer purchasing patterns.",
+     learn:"Data cleaning, exploratory data analysis, data visualization, and extracting insights.", tools:["Python","Pandas","Matplotlib"], github:""},
+    {cat:"SQL", thumb:"table", g:["#312e81","#1d4ed8"], title:"SQL Business Insights Project",
+     desc:"Practiced SQL queries on a sample business database to analyze revenue, customer activity, and product performance.",
+     learn:"SQL joins, GROUP BY, aggregate functions, subqueries, and analytical thinking.", tools:["SQL"], github:""},
+    {cat:"Machine Learning", thumb:"model", g:["#5b21b6","#1e40af"], title:"Student Performance Prediction",
+     desc:"Built a beginner-level machine learning project to explore how different factors influence student performance using a sample dataset.",
+     learn:"Data preprocessing, feature selection, model training, and model evaluation.", tools:["Machine Learning"], github:""}
+  ],
+  testimonials: []      // keep empty until you have genuine feedback; empty shows the honest empty state
+};
+
+/* ===================== Rendering helpers (no need to edit) ===================== */
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const svg = (p, s = 22) => `<svg viewBox="0 0 24 24" width="${s}" height="${s}" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
+const I = {
+  github:'<path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/>',
+  linkedin:'<path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2zM4 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/>',
+  mail:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>',
+  chart:'<path d="M3 3v18h18"/><path d="m7 15 4-5 3 3 5-7"/>',
+  code:'<path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/>',
+  db:'<ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>',
+  net:'<circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="m8 7.5 3 8M16 7.5l-3 8M8.5 6h7"/>',
+  spark:'<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/>',
+  search:'<circle cx="11" cy="11" r="7"/><path d="m21 21-5-5"/>',
+  layers:'<path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/>',
+  chat:'<path d="M4 4h16v12H8l-4 4z"/>',
+  check:'<path d="m5 12 5 5 9-10"/>',
+  up:'<path d="m6 15 6-6 6 6"/>',
+  menu:'<path d="M4 7h16M4 12h16M4 17h16"/>',
+  x:'<path d="m6 6 12 12M18 6 6 18"/>'
+};
+const TH = { // inline-SVG project thumbnails (no images needed)
+  chart:'<svg viewBox="0 0 200 110" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20 92h165M20 92V15" opacity=".5"/><rect x="35" y="58" width="18" height="34" rx="3" fill="currentColor" opacity=".35" stroke="none"/><rect x="65" y="42" width="18" height="50" rx="3" fill="currentColor" opacity=".5" stroke="none"/><rect x="95" y="65" width="18" height="27" rx="3" fill="currentColor" opacity=".35" stroke="none"/><rect x="125" y="30" width="18" height="62" rx="3" fill="currentColor" opacity=".6" stroke="none"/><path d="M40 50l30-14 30 18 40-30 28 8"/></svg>',
+  table:'<svg viewBox="0 0 200 110" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="30" y="15" width="140" height="80" rx="8"/><path d="M30 38h140M30 58h140M30 78h140M80 15v80M125 15v80" opacity=".6"/><rect x="31" y="16" width="138" height="22" rx="7" fill="currentColor" opacity=".25" stroke="none"/></svg>',
+  model:'<svg viewBox="0 0 200 110" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M40 28l60 12M40 28l60 42M40 55l60-15M40 55l60 15M40 82l60-42M40 82l60-12M100 40l60 15M100 70l60-15" opacity=".5"/><g fill="currentColor" stroke="none"><circle cx="40" cy="28" r="7"/><circle cx="40" cy="55" r="7"/><circle cx="40" cy="82" r="7"/><circle cx="100" cy="40" r="7"/><circle cx="100" cy="70" r="7"/><circle cx="160" cy="55" r="9"/></g></svg>'
+};
+// Visible placeholder + HTML TODO comment
+const ph = t => `<span class="ph">[Add: ${t}]</span><!-- TODO: ${t} -->`;
+const href = u => u || "#", ext = u => u ? ' target="_blank" rel="noopener"' : "";
+const soc = () => [["github","GitHub"],["linkedin","LinkedIn"]].map(([k,l]) => { const u = CFG.links[k];
+  return `<a class="ic${u?"":" miss"}" href="${href(u)}"${ext(u)} aria-label="${l}${u?"":" (link not added yet)"}">${svg(I[k])}</a>`; }).join("")
+  + `<a class="ic" href="mailto:${CFG.email}" aria-label="Email ${CFG.name}">${svg(I.mail)}</a>`;
+const arch = cls => `<div class="arch ${cls||""}">${CFG.photo ? `<img src="${CFG.photo}" alt="Portrait of ${CFG.name}">` : `<span class="script grad">${CFG.initials}</span>${ph("your photo")}`}</div>`;
+const rv = (i = 0) => `class="rv" style="--d:${(i % 6) * .08}s"`;
+const head = (lbl, title) => `<div class="head rv"><span class="lbl">${lbl}</span><h2>${title}</h2></div>`;
+const linkBtn = (key, label) => `<a class="btn sm" href="${href(CFG.links[key])}"${ext(CFG.links[key])}>${label}${CFG.links[key] ? "" : " " + ph(label + " link")}</a>`;
+
+/* ===================== Sections ===================== */
+const S = {};
+S.home = `<section id="home" class="hz" aria-label="Introduction"><div class="wrap hero"><div>
+  <p class="intro rv">This Is</p>
+  <h1 class="rv"><span class="script grad">${CFG.name}</span><span class="role">${CFG.role}</span></h1>
+  <p class="lead rv">${CFG.pitch}</p>
+  <div class="row rv"><a class="btn pri" href="#projects">View Projects</a>
+  <a class="btn" href="${href(CFG.links.cv)}"${CFG.links.cv ? " download" : ""}>Download CV${CFG.links.cv ? "" : " " + ph("CV link")}</a></div>
+  <div class="socs rv">${soc()}</div></div>
+  <div class="vis rv"><div class="shape s1"></div><div class="shape s2"></div>${arch()}</div></div></section>`;
+
+S.areas = `<section id="areas"><div class="wrap">${head("What I'm learning", "Areas of Interest")}
+  <div class="grid areas">${CFG.areas.map((a, i) => `<article class="card rv" style="--d:${(i % 3) * .1}s"><div class="ico">${svg(I[a.icon], 24)}</div><h3>${a.title}</h3><p>${a.text}</p></article>`).join("")}</div></div></section>`;
+
+S.about = `<section id="about" class="alt"><div class="wrap"><div class="about">
+  <div class="vis rv">${arch("sm")}</div>
+  <div class="rv"><span class="lbl">About me</span><h2>An aspiring Data Analyst who learns by building</h2>
+  ${CFG.bio.map(p => `<p>${p}</p>`).join("")}
+  <div class="stats">${[[CFG.areas.length, "focus areas"], [CFG.projects.length, "learning projects"]].map(([n, t]) => `<div class="stat"><span class="chk">${svg(I.check, 20)}</span><span><b>${n}</b> ${t}</span></div>`).join("")}</div>
+  <div class="chips">${CFG.interests.map(c => `<span class="chip">${c}</span>`).join("")}</div></div></div>
+  <div class="skills">${`<div class="head rv"><span class="lbl">Progress</span><h2>Skills I'm Building</h2><p>Every skill below is a work in progress.</p></div>`}
+  <div class="sk">${CFG.skills.map((s, i) => `<div class="card rv" style="--d:${(i % 2) * .1}s"><div class="top"><span>${s.n}</span><small>${s.stage}</small></div>
+  <div class="bar" role="img" aria-label="${s.n}: ${s.stage}"><i style="--w:${s.level}%"></i></div></div>`).join("")}</div></div></div></section>`;
+
+S.process = `<section id="process"><div class="wrap">${head("How I work", "Working Process")}
+  <div class="steps">${CFG.process.map((p, i) => `<div class="step rv" style="--d:${i * .12}s"><div class="circ">${svg(I[p.icon], 28)}<b>${i + 1}</b></div><div><h3>${p.title}</h3><p>${p.text}</p></div></div>`).join("")}</div></div></section>`;
+
+S.projects = `<section id="projects" class="alt hz"><div class="wrap">${head("My work", "Projects")}
+  <div class="tabs rv" role="group" aria-label="Filter projects">${CFG.filters.map((f, i) => `<button class="tab" aria-pressed="${i === 0}" data-f="${f}">${f}</button>`).join("")}</div>
+  <div class="grid" id="pgrid">${CFG.projects.map((p, i) => `<article class="card proj rv" data-cat="${p.cat}" style="--d:${(i % 3) * .1}s">
+  <div class="thumb" style="--g1:${p.g[0]};--g2:${p.g[1]}">${TH[p.thumb]}<span class="badge">Sample project</span></div>
+  <h3>${p.title}</h3><p>${p.desc}</p><p class="kl"><b>Key learning:</b> ${p.learn}</p>
+  <div class="tags">${p.tools.map(t => `<span class="tag">${t}</span>`).join("")}</div>
+  <a class="btn sm" href="${href(p.github)}"${ext(p.github)}>View Project on GitHub${p.github ? "" : " " + ph("GitHub link")}</a></article>`).join("")}</div></div></section>`;
+
+S.testimonials = `<section id="testimonials"><div class="wrap">${head("Feedback", "Testimonials")}
+  ${CFG.testimonials.length ? `<div class="grid">${CFG.testimonials.map(t => `<figure class="card rv"><blockquote><p>${t.quote}</p></blockquote><figcaption>${t.who}</figcaption></figure>`).join("")}</div>`
+  : `<div class="card empty rv"><div class="ico">${svg(I.chat, 24)}</div><p>No testimonials yet. This section will be updated when genuine feedback from mentors, collaborators, or project partners becomes available.</p></div>`}</div></section>`;
+
+S.contact = `<section id="contact" class="hz"><div class="wrap"><div class="cta rv">
+  <div><span class="lbl">Contact</span><h2>Let's connect</h2><p>Questions, feedback, or a chance to collaborate? Send me an email.</p>
+  <a class="mail" href="mailto:${CFG.email}">${CFG.email}</a>
+  <div class="row">${linkBtn("linkedin", "LinkedIn")}${linkBtn("github", "GitHub")}${linkBtn("portfolio", "Portfolio")}</div></div>
+  <form id="cf"><div><label for="nm">Name</label><input id="nm" name="nm" autocomplete="name" required></div>
+  <div><label for="em">Email</label><input id="em" name="em" type="email" autocomplete="email" required></div>
+  <div><label for="msg">Message</label><textarea id="msg" name="msg" required></textarea></div>
+  <button class="btn pri" type="submit">Open in my email app</button>
+  <p class="note">This opens your email app with the message filled in. Nothing is sent from this page.</p></form></div></div></section>`;
+
+/* ===================== Mount ===================== */
+$("#main").innerHTML = ["home","areas","about","process","projects","testimonials","contact"].map(k => S[k]).join("");
+$("#logo").textContent = CFG.name.split(" ")[0];
+$("#menu").innerHTML = [["home","Home"],["areas","Areas"],["about","About"],["process","Process"],["projects","Projects"],["contact","Contact"]].map(([id, l]) => `<li><a href="#${id}">${l}</a></li>`).join("");
+$("#foot").innerHTML = `<div class="wrap foot"><div><a class="logo script grad" href="#home" aria-label="Back to top">${CFG.name.split(" ")[0]}</a><p>${CFG.tagline}</p></div>
+  <div class="socs">${soc()}</div>
+  <div><a class="btn sm" href="#home">Back to top ${svg(I.up, 18)}</a><p class="note" style="margin-top:8px">&copy; ${new Date().getFullYear()} ${CFG.name}</p></div></div>`;
+
+/* Mobile menu */
+const nav = $("#nav"), bg = $("#burger");
+const setMenu = o => { nav.classList.toggle("open", o); bg.setAttribute("aria-expanded", String(o)); bg.setAttribute("aria-label", o ? "Close menu" : "Open menu"); bg.innerHTML = svg(o ? I.x : I.menu); };
+bg.addEventListener("click", () => setMenu(!nav.classList.contains("open")));
+$("#menu").addEventListener("click", e => { if (e.target.closest("a")) setMenu(false); });
+document.addEventListener("keydown", e => { if (e.key === "Escape") setMenu(false); });
+setMenu(false);
+document.addEventListener("click", e => { if (e.target.closest('a[href="#"]')) e.preventDefault(); }); // placeholder links do nothing
+
+/* Project filter with fade/scale */
+const cards = $$(".proj");
+$$(".tab").forEach(t => t.addEventListener("click", () => {
+  $$(".tab").forEach(b => b.setAttribute("aria-pressed", String(b === t)));
+  cards.forEach(c => {
+    const ok = t.dataset.f === "All" || c.dataset.cat === t.dataset.f;
+    if (ok) { c.hidden = false; void c.offsetWidth; c.classList.remove("out"); }
+    else { c.classList.add("out"); setTimeout(() => { if (c.classList.contains("out")) c.hidden = true; }, 300); }
+  });
+}));
+
+/* Contact form: builds a mailto: link (no backend) */
+$("#cf").addEventListener("submit", e => {
+  e.preventDefault(); const f = e.target;
+  const body = `${f.msg.value}\n\n${f.nm.value} (${f.em.value})`;
+  location.href = `mailto:${CFG.email}?subject=${encodeURIComponent("Portfolio message from " + f.nm.value)}&body=${encodeURIComponent(body)}`;
+});
+
+/* Scroll reveal, skill bars, active nav */
+const io = "IntersectionObserver" in window ? new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  const el = e.target; el.classList.add("in"); io.unobserve(el);
+  if (el.classList.contains("card")) setTimeout(() => el.classList.remove("rv"), 1600); // hand transitions back to hover/filter
+}), { threshold: .12 }) : null;
+$$(".rv").forEach(el => io ? io.observe(el) : el.classList.add("in"));
+if ("IntersectionObserver" in window) {
+  const so = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return;
+    $$("#menu a").forEach(a => a.getAttribute("href") === "#" + e.target.id ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current")); }), { rootMargin: "-45% 0px -50% 0px" });
+  $$("main section[id]").forEach(s => so.observe(s));
+}
+</script>
+</body>
+</html>
